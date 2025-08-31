@@ -1,0 +1,45 @@
+<?php
+include('includes/header.php');
+require_once 'code.php';
+if(!isset($_SESSION['user'])){
+   header("Location: login.php");
+}
+
+
+
+
+include('includes/navbar.php');
+?>
+
+
+<div id="layoutSidenav">
+    <?php
+    include('includes/side_menu.php');
+    ?>
+            <div id="layoutSidenav_content">
+                <main>
+                    <div class="container-fluid px-4">
+                        <h1 class="mt-4">Sidenav Light</h1>
+                        <ol class="breadcrumb mb-4">
+                            <li class="breadcrumb-item"><a href="index.html">Dashboard</a></li>
+                            <li class="breadcrumb-item active">Sidenav Light</li>
+                        </ol>
+                        <div class="card mb-4">
+                            <div class="card-body">
+                                This page is an example of using the light side navigation option. By appending the
+                                <code>.sb-sidenav-light</code>
+                                class to the
+                                <code>.sb-sidenav</code>
+                                class, the side navigation will take on a light color scheme. The
+                                <code>.sb-sidenav-dark</code>
+                                is also available for a darker option.
+                            </div>
+                        </div>
+                    </div>
+                </main>
+
+
+<?php
+include('includes/scripts.php');
+include('includes/footer.php');
+?>
